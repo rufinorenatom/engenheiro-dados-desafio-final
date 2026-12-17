@@ -150,8 +150,10 @@ activemq-data/
 *.sage.py
 
 # Environments
+.config
 .env
 .envrc
+.env_kafka_connect
 .venv
 env/
 venv/
